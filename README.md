@@ -1,6 +1,6 @@
 # LP Guimarães & Ferreira Sociedade de Advogados — Golpe do Pix e Motoristas de aplicativo
 
-Site estático (HTML/CSS/JS puro, sem build), no mesmo padrão das demais LPs ADS BR na Vercel.
+Site estático (HTML/CSS/JS puro, sem build), no mesmo padrão das demais LPs ADS BR na Vercel (projeto `lp-guimaraes-ferreira`, time ads-br).
 Design criado no Claude Design e convertido para este repositório.
 
 | Rota | Arquivo | O que faz |
