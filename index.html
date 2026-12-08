@@ -14,7 +14,7 @@
 <meta property="og:description" content="Golpe do Pix ou conta de motorista bloqueada? Entenda quais medidas podem ser avaliadas. Atendimento no estado de São Paulo.">
 <meta property="og:image" content="assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="assets/img/bg-hero.webp" imagesrcset="assets/img/bg-hero-m.webp 900w, assets/img/bg-hero.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/bg-pix.webp" imagesrcset="assets/img/bg-pix-m.webp 900w, assets/img/bg-pix.webp 1920w" imagesizes="(min-width: 960px) 50vw, 100vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -34,7 +34,7 @@ html{scroll-behavior:smooth}*{box-sizing:border-box}body{margin:0;font-family:In
 @keyframes pulse{0%,100%{box-shadow:0 12px 30px rgba(0,0,0,.3),0 0 0 0 rgba(37,211,102,.45)}50%{box-shadow:0 12px 30px rgba(0,0,0,.3),0 0 0 14px rgba(37,211,102,0)}}@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1.02)}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes cue{0%{transform:translateY(0);opacity:0}40%{opacity:1}100%{transform:translateY(14px);opacity:0}}@keyframes rv{from{opacity:0;transform:translateY(46px)}to{opacity:1;transform:none}}@keyframes px{from{transform:translateY(-12%) scale(1.3)}to{transform:translateY(12%) scale(1.3)}}@keyframes pxh{from{transform:translateY(0)}to{transform:translateY(32%)}}
 .r1{animation:rise .9s .1s cubic-bezier(.2,.7,.2,1) both}.r2{animation:rise .9s .25s cubic-bezier(.2,.7,.2,1) both}.r3{animation:rise .9s .4s cubic-bezier(.2,.7,.2,1) both}.r4{animation:rise .9s .55s cubic-bezier(.2,.7,.2,1) both}.kb{animation:kb 20s ease-out both}.grow{transform-origin:left;animation:grow 1.2s .5s cubic-bezier(.7,0,.2,1) both}.tick{animation:tick 48s linear infinite}.cue{animation:cue 2s ease-in-out infinite}.fade{animation:rise .45s ease both}
 @supports (animation-timeline: view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 26%}.px{animation:px linear both;animation-timeline:view();animation-range:cover 0% cover 100%}.pxh{animation:pxh linear both;animation-timeline:view();animation-range:exit 0% exit 100%}.draw{transform-origin:left;animation:grow linear both;animation-timeline:view();animation-range:entry 20% cover 45%}}
-.menubtn{display:none}@media(max-width:940px){.navlinks,.hdr-cta{display:none!important}.menubtn{display:inline-flex}}
+.split{display:flex;flex-wrap:wrap;background:#161516}.panel{position:relative;overflow:hidden;flex:1 1 460px;min-height:620px;display:flex;align-items:flex-end;transition:flex-grow .8s cubic-bezier(.2,.7,.2,1)}.panel+.panel{border-left:1px solid rgba(255,255,255,.12)}.panel .zoom{position:absolute;inset:0;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}.panel:hover .zoom{transform:scale(1.07)}.panel-in{position:relative;z-index:1;width:100%;max-width:600px;padding:56px 52px;display:flex;flex-direction:column;gap:18px}.tagp{align-self:flex-start;font:700 12px/1 Inter,sans-serif;letter-spacing:.18em;color:#fff;background:#983134;padding:9px 12px}.chipp{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;margin:0;padding:9px 13px;border:1px solid rgba(255,255,255,.32);background:rgba(22,21,22,.35);font:600 13px/1.3 Inter,sans-serif;color:#fff}@media(min-width:960px){.split:hover .panel{flex-grow:.8}.split .panel:hover{flex-grow:1.35}}@media(max-width:640px){.panel{min-height:540px}.panel-in{padding:40px 22px}.panel+.panel{border-left:0;border-top:1px solid rgba(255,255,255,.12)}}.canal{display:flex;align-items:center;gap:16px;padding:20px 22px;background:#FFFFFF;border:1px solid #E6E2DF;color:#2A2829;text-decoration:none;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}.canal:hover{transform:translateY(-4px);border-color:#983134;box-shadow:0 18px 36px rgba(28,28,30,.08);color:#2A2829}.canal:focus-visible{outline:3px solid #EC3137;outline-offset:2px}.canal .ic{flex:none;width:46px;height:46px;display:flex;align-items:center;justify-content:center;background:#983134;color:#fff}.menubtn{display:none}@media(max-width:940px){.navlinks,.hdr-cta{display:none!important}.menubtn{display:inline-flex}}
 @media(max-width:640px){.m-center{text-align:center;align-items:center;justify-content:center}.m-full{width:100%}.sec{padding-top:72px!important;padding-bottom:72px!important}.ov-side{background:linear-gradient(180deg,rgba(22,21,22,.72),rgba(22,21,22,.9))!important}.hero-min{min-height:auto!important;padding-top:96px!important}.card-pad{padding:26px 20px!important}}
 @media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
@@ -49,9 +49,7 @@ html{scroll-behavior:smooth}*{box-sizing:border-box}body{margin:0;font-family:In
 <!-- 01 HEADER -->
 <header style="position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.94); backdrop-filter: saturate(160%) blur(10px); -webkit-backdrop-filter: saturate(160%) blur(10px); border-bottom: 1px solid rgba(42,40,41,0.08)">
 <div style="max-width: 1240px; margin: 0 auto; padding: 0 24px; height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
-<a href="#topo" aria-label="Guimarães &amp; Ferreira Sociedade de Advogados — início" style="display: flex; align-items: center; height: 100%">
-<span style="display: flex; align-items: center; gap: 12px; text-decoration: none"><img src="assets/img/logo-marca.webp" alt="" width="240" height="240" style="display: block; height: 50px; width: auto"><span style="display: flex; flex-direction: column; gap: 4px; line-height: 1"><span style="font: 800 17px/1 Manrope, sans-serif; letter-spacing: 0.02em; color: #2A2829; white-space: nowrap">GUIMARÃES <span style="color: #983134">&amp;</span> FERREIRA</span><span style="font: 600 9.5px/1 Inter, sans-serif; letter-spacing: 0.2em; color: #6A6567; white-space: nowrap">SOCIEDADE DE ADVOGADOS</span></span></span>
-</a>
+<a href="#topo" aria-label="Guimarães &amp; Ferreira Sociedade de Advogados — início" style="display: flex; align-items: center; height: 100%"><img src="assets/img/logo-gf.webp" alt="Guimarães &amp; Ferreira Sociedade de Advogados" width="720" height="458" style="display: block; height: 64px; width: auto"></a>
 <nav aria-label="Principal" class="navlinks" style="display: flex; align-items: center; gap: 34px">
 <a class="navlink" href="#golpe-pix">Golpe do Pix</a>
 <a class="navlink" href="#motoristas">Motoristas de aplicativo</a>
@@ -73,29 +71,41 @@ html{scroll-behavior:smooth}*{box-sizing:border-box}body{margin:0;font-family:In
 </header>
 
 <main>
-<!-- 02 HERO — foto de fundo -->
-<section id="topo" style="position: relative; overflow: hidden; background: #161516; color: #FFFFFF">
-<div class="pxh" style="position: absolute; inset: 0; will-change: transform"><img class="kb" src="assets/img/bg-hero.webp" srcset="assets/img/bg-hero-m.webp 900w, assets/img/bg-hero.webp 1920w" sizes="100vw" width="1920" height="1097" alt="Advogada em atendimento a um cliente em escritório com vista para a cidade de São Paulo" fetchpriority="high" loading="eager" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% center"></div>
-<div class="ov-side" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(22,21,22,0.96) 0%, rgba(22,21,22,0.86) 38%, rgba(22,21,22,0.35) 70%, rgba(22,21,22,0.2) 100%)"></div>
-<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 180px; background: linear-gradient(180deg, rgba(22,21,22,0), rgba(22,21,22,0.85))"></div>
-<div class="hero-min sec" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 120px 24px 130px; min-height: 760px; display: flex; align-items: center">
-<div class="m-center" style="max-width: 660px; display: flex; flex-direction: column; gap: 28px">
-<span class="r1" style="display: inline-flex; align-self: flex-start; align-items: center; gap: 14px; font: 600 12px/1 Inter, sans-serif; letter-spacing: 0.22em; color: #F1A9AB"><span class="grow" style="display: block; width: 44px; height: 2px; background: #EC3137"></span>DIREITO BANCÁRIO E DO CONSUMIDOR</span>
-<h1 class="r2" style="margin: 0; font-size: clamp(36px, 4.8vw, 64px); line-height: 1.04; font-weight: 800; letter-spacing: -0.03em; color: #FFFFFF">Teve prejuízo com um golpe do Pix? <span style="color: #F07C80">Saiba quais medidas podem ser tomadas.</span></h1>
-<p class="r3" style="margin: 0; font-size: 19px; line-height: 1.6; color: rgba(255,255,255,0.82); max-width: 540px">Analisamos fraudes bancárias via Pix para identificar possíveis responsabilidades e indicar os caminhos jurídicos.</p>
-<div class="r4 m-center" style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 6px">
-<a class="btn btn-wine m-full" href="#formulario" data-cta="hero" data-servico="Golpe do Pix">Analisar meu caso
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="btn btn-line-l m-full" href="#formulario" data-cta="hero_motorista" data-servico="Bloqueio de conta de motorista">Sou motorista com conta bloqueada</a>
+<!-- 02 HERO — as duas frentes com o mesmo destaque -->
+<section id="topo" aria-labelledby="t-hero" style="position: relative; background: #161516; color: #FFFFFF">
+<div style="background: #161516; border-bottom: 1px solid rgba(255,255,255,0.08)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 42px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 48px">
+<div class="r1 m-center" style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<span style="display: inline-flex; align-self: flex-start; align-items: center; gap: 14px; font: 600 12px/1 Inter, sans-serif; letter-spacing: 0.22em; color: #F1A9AB"><span class="grow" style="display: block; width: 44px; height: 2px; background: #EC3137"></span>DIREITO BANCÁRIO E DO CONSUMIDOR</span>
+<h1 id="t-hero" style="margin: 0; font-size: clamp(30px, 3.6vw, 50px); line-height: 1.08; font-weight: 800; letter-spacing: -0.03em; color: #FFFFFF">Golpe do Pix ou conta de motorista bloqueada? <span style="color: #F07C80">Entenda quais medidas podem ser tomadas.</span></h1>
 </div>
-<p class="r4" style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 14px; color: rgba(255,255,255,0.72)">
-<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F07C80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-Atendimento para casos em todo o estado de São Paulo.</p>
+<p class="r2 m-center" style="margin: 0; flex: 0 1 340px; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.74)">Escolha a sua situação abaixo. Atendimento para casos em todo o estado de São Paulo.</p>
 </div>
 </div>
-<a href="#identificacao" aria-label="Rolar para a próxima seção" style="position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); width: 26px; height: 42px; border: 1.5px solid rgba(255,255,255,0.45); border-radius: 14px; display: flex; justify-content: center; padding-top: 8px">
-<span class="cue" aria-hidden="true" style="display: block; width: 3px; height: 8px; border-radius: 2px; background: #FFFFFF"></span>
-</a>
+<div class="split r3">
+<article class="panel" aria-labelledby="t-hp">
+<div class="pxh" style="position: absolute; inset: 0; will-change: transform"><div class="zoom"><img class="kb" src="assets/img/bg-pix.webp" srcset="assets/img/bg-pix-m.webp 900w, assets/img/bg-pix.webp 1920w" sizes="(min-width: 960px) 50vw, 100vw" width="1920" height="1097" alt="Pessoa consultando o aplicativo do banco no celular" fetchpriority="high" loading="eager" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% center"></div></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(22,21,22,0.2) 0%, rgba(22,21,22,0.55) 42%, rgba(22,21,22,0.95) 100%)"></div>
+<div class="panel-in">
+<span class="tagp">01 · GOLPE DO PIX</span>
+<h2 id="t-hp" style="margin: 0; font-size: clamp(30px, 3.2vw, 46px); line-height: 1.06; font-weight: 800; letter-spacing: -0.03em; color: #FFFFFF">Teve prejuízo com um golpe do Pix?</h2>
+<p style="margin: 0; max-width: 480px; font-size: 18px; line-height: 1.6; color: rgba(255,255,255,0.84)">Analisamos fraudes bancárias via Pix para identificar possíveis responsabilidades do banco.</p>
+<p class="chipp"><span aria-hidden="true" style="width: 7px; height: 7px; background: #EC3137; transform: rotate(45deg)"></span>Prioridade para prejuízos acima de R$ 5.000</p>
+<a class="btn btn-wine m-full" href="#formulario" data-cta="hero" data-servico="Golpe do Pix" style="align-self: flex-start; margin-top: 6px">Analisar meu caso <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</article>
+<article class="panel" aria-labelledby="t-hm">
+<div class="pxh" style="position: absolute; inset: 0; will-change: transform"><div class="zoom"><img class="kb" src="assets/img/bg-motorista.webp" srcset="assets/img/bg-motorista-m.webp 900w, assets/img/bg-motorista.webp 1920w" sizes="(min-width: 960px) 50vw, 100vw" width="1920" height="1097" alt="Motorista de aplicativo dirigindo à noite em São Paulo" fetchpriority="high" loading="eager" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 35% center"></div></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(22,21,22,0.2) 0%, rgba(22,21,22,0.55) 42%, rgba(22,21,22,0.95) 100%)"></div>
+<div class="panel-in">
+<span class="tagp">02 · MOTORISTAS DE APLICATIVO</span>
+<h2 id="t-hm" style="margin: 0; font-size: clamp(30px, 3.2vw, 46px); line-height: 1.06; font-weight: 800; letter-spacing: -0.03em; color: #FFFFFF">Teve sua conta de motorista bloqueada?</h2>
+<p style="margin: 0; max-width: 480px; font-size: 18px; line-height: 1.6; color: rgba(255,255,255,0.84)">Uber, 99 ou outra plataforma: avaliamos o bloqueio e as medidas para buscar a reativação da conta.</p>
+<p class="chipp"><span aria-hidden="true" style="width: 7px; height: 7px; background: #EC3137; transform: rotate(45deg)"></span>Bloqueio sem justificativa clara</p>
+<a class="btn btn-wine m-full" href="#formulario" data-cta="hero_motorista" data-servico="Bloqueio de conta de motorista" style="align-self: flex-start; margin-top: 6px">Quero avaliar meu bloqueio <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</article>
+</div>
 </section>
 
 <!-- Faixa em movimento -->
@@ -148,7 +158,7 @@ Atendimento para casos em todo o estado de São Paulo.</p>
 
 <!-- 04 GOLPE DO PIX — foto de fundo -->
 <section id="golpe-pix" aria-labelledby="t-pix" style="position: relative; overflow: hidden; background: #161516; color: #FFFFFF">
-<img class="px" src="assets/img/bg-pix.webp" srcset="assets/img/bg-pix-m.webp 900w, assets/img/bg-pix.webp 1920w" sizes="100vw" width="1920" height="1097" alt="Pessoa consultando o aplicativo do banco no celular à noite" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% center">
+<img class="px" src="assets/img/bg-hero.webp" srcset="assets/img/bg-hero-m.webp 900w, assets/img/bg-hero.webp 1920w" sizes="100vw" width="1920" height="1097" alt="Advogada em atendimento a um cliente em escritório" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% center">
 <div class="ov-side" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(22,21,22,0.97) 0%, rgba(22,21,22,0.9) 45%, rgba(22,21,22,0.55) 100%)"></div>
 <div class="sec" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 130px 24px; display: flex; flex-direction: column; gap: 64px">
 <div style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
@@ -187,26 +197,9 @@ Atendimento para casos em todo o estado de São Paulo.</p>
 </div>
 </section>
 
-<!-- 05 COMO FUNCIONA -->
-<section id="como-funciona" aria-labelledby="t-como" style="background: #FFFFFF">
-<div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 64px">
-<div class="rv m-center" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
-<h2 id="t-como" style="margin: 0; max-width: 640px; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; color: #2A2829">Entenda como podemos analisar seu caso</h2>
-<p style="margin: 0; max-width: 400px; font-size: 17px; line-height: 1.65; color: #6A6567">Quatro etapas, do primeiro contato aos próximos passos.</p>
-</div>
-<div aria-hidden="true" class="draw" style="height: 2px; background: linear-gradient(90deg, #983134, #EC3137 60%, #E2DEDA)"></div>
-<ol style="margin: -40px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 44px 34px">
-<li class="rv" style="display: flex; flex-direction: column; gap: 14px; padding-top: 30px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #2A2829; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Manrope, sans-serif">01</span><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800; color: #2A2829">Primeiro contato</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #545052">Você conta brevemente o que aconteceu.</p></li>
-<li class="rv" style="display: flex; flex-direction: column; gap: 14px; padding-top: 30px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #2A2829; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Manrope, sans-serif">02</span><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800; color: #2A2829">Análise das informações</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #545052">A equipe avalia o ocorrido, os registros e o que já foi feito.</p></li>
-<li class="rv" style="display: flex; flex-direction: column; gap: 14px; padding-top: 30px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #2A2829; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Manrope, sans-serif">03</span><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800; color: #2A2829">Orientação jurídica</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #545052">Você conhece os caminhos jurídicos possíveis.</p></li>
-<li class="rv" style="display: flex; flex-direction: column; gap: 14px; padding-top: 30px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #983134; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Manrope, sans-serif; box-shadow: 0 0 0 7px rgba(152,49,52,0.12)">04</span><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800; color: #2A2829">Próximos passos</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #545052">Havendo viabilidade e interesse, explicamos como seguir.</p></li>
-</ol>
-</div>
-</section>
-
 <!-- 06 MOTORISTAS — foto de fundo -->
 <section id="motoristas" aria-labelledby="t-mot" style="position: relative; overflow: hidden; background: #161516; color: #FFFFFF">
-<img class="px" src="assets/img/bg-motorista.webp" srcset="assets/img/bg-motorista-m.webp 900w, assets/img/bg-motorista.webp 1920w" sizes="100vw" width="1920" height="1097" alt="Motorista de aplicativo dirigindo à noite em avenida de São Paulo, com o celular no suporte do painel" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% center">
+<img class="px" src="assets/img/bg-cidade.webp" srcset="assets/img/bg-cidade-m.webp 900w, assets/img/bg-cidade.webp 1920w" sizes="100vw" width="1920" height="1097" alt="Vista noturna de avenidas de São Paulo" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center">
 <div class="ov-side" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(270deg, rgba(22,21,22,0.97) 0%, rgba(22,21,22,0.9) 46%, rgba(22,21,22,0.45) 100%)"></div>
 <div class="sec" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 140px 24px; display: flex; justify-content: flex-end">
 <div class="rv m-center" style="max-width: 620px; display: flex; flex-direction: column; gap: 24px">
@@ -224,6 +217,23 @@ Atendimento para casos em todo o estado de São Paulo.</p>
 <a class="btn btn-wine m-full" href="#formulario" data-cta="motoristas" data-servico="Bloqueio de conta de motorista">Quero avaliar meu bloqueio</a>
 </div>
 </div>
+</div>
+</section>
+
+<!-- 05 COMO FUNCIONA -->
+<section id="como-funciona" aria-labelledby="t-como" style="background: #FFFFFF">
+<div class="sec" style="max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 64px">
+<div class="rv m-center" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px">
+<h2 id="t-como" style="margin: 0; max-width: 640px; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; color: #2A2829">Entenda como podemos analisar seu caso</h2>
+<p style="margin: 0; max-width: 400px; font-size: 17px; line-height: 1.65; color: #6A6567">Quatro etapas, do primeiro contato aos próximos passos.</p>
+</div>
+<div aria-hidden="true" class="draw" style="height: 2px; background: linear-gradient(90deg, #983134, #EC3137 60%, #E2DEDA)"></div>
+<ol style="margin: -40px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 44px 34px">
+<li class="rv" style="display: flex; flex-direction: column; gap: 14px; padding-top: 30px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #2A2829; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Manrope, sans-serif">01</span><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800; color: #2A2829">Primeiro contato</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #545052">Você conta brevemente o que aconteceu.</p></li>
+<li class="rv" style="display: flex; flex-direction: column; gap: 14px; padding-top: 30px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #2A2829; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Manrope, sans-serif">02</span><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800; color: #2A2829">Análise das informações</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #545052">A equipe avalia o ocorrido, os registros e o que já foi feito.</p></li>
+<li class="rv" style="display: flex; flex-direction: column; gap: 14px; padding-top: 30px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #2A2829; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Manrope, sans-serif">03</span><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800; color: #2A2829">Orientação jurídica</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #545052">Você conhece os caminhos jurídicos possíveis.</p></li>
+<li class="rv" style="display: flex; flex-direction: column; gap: 14px; padding-top: 30px"><span style="width: 58px; height: 58px; border-radius: 50%; background: #983134; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font: 800 18px/1 Manrope, sans-serif; box-shadow: 0 0 0 7px rgba(152,49,52,0.12)">04</span><h3 style="margin: 8px 0 0; font-size: 21px; font-weight: 800; color: #2A2829">Próximos passos</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #545052">Havendo viabilidade e interesse, explicamos como seguir.</p></li>
+</ol>
 </div>
 </section>
 
@@ -259,24 +269,34 @@ Atendimento para casos em todo o estado de São Paulo.</p>
 </div>
 </section>
 
-<!-- 08 SOBRE O ESCRITÓRIO -->
-<section id="sobre" aria-labelledby="t-sobre" style="position: relative; overflow: hidden; background: #1E1D1E; color: #FFFFFF">
-<div aria-hidden="true" style="position: absolute; left: -160px; bottom: -220px; width: 620px; height: 620px; border: 1px solid rgba(236,49,55,0.18); border-radius: 50%"></div>
-<div aria-hidden="true" style="position: absolute; left: -60px; bottom: -120px; width: 420px; height: 420px; border: 1px solid rgba(255,255,255,0.06); border-radius: 50%"></div>
-<div class="sec" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 90px">
+<!-- 08 SOBRE O ESCRITÓRIO + CANAIS OFICIAIS -->
+<section id="sobre" aria-labelledby="t-sobre" style="position: relative; overflow: hidden; background: #FFFFFF">
+<div class="sec" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 72px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px 90px">
 <div class="rv" style="flex: 1 1 360px; min-width: 0; display: flex; justify-content: center">
-<div style="display: flex; flex-direction: column; align-items: center; gap: 22px; text-align: center"><img src="assets/img/logo-marca-dark.webp" alt="" loading="lazy" decoding="async" width="240" height="240" style="width: 220px; height: auto"><span style="font: 800 30px/1.1 Manrope, sans-serif; letter-spacing: 0.02em; color: #FFFFFF">GUIMARÃES <span style="color: #EC3137">&amp;</span> FERREIRA</span><span style="font: 600 12px/1 Inter, sans-serif; letter-spacing: 0.26em; color: rgba(255,255,255,0.7)">SOCIEDADE DE ADVOGADOS</span></div>
+<img src="assets/img/logo-gf.webp" alt="Guimarães &amp; Ferreira Sociedade de Advogados — OAB/SP 12.681" loading="lazy" decoding="async" width="720" height="458" style="width: 100%; max-width: 440px; height: auto">
 </div>
 <div class="rv m-center" style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<span style="display: inline-flex; align-self: flex-start; align-items: center; gap: 14px; font: 600 12px/1 Inter, sans-serif; letter-spacing: 0.22em; color: #F1A9AB"><span class="draw" style="display: block; width: 44px; height: 2px; background: #EC3137"></span>SOBRE O ESCRITÓRIO</span>
-<h2 id="t-sobre" style="margin: 0; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; color: #FFFFFF">Compromisso com uma atuação jurídica responsável</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.65; color: rgba(255,255,255,0.82)">Orientação e defesa de interesses jurídicos com atendimento profissional, transparente e atento a cada situação.</p>
+<span style="display: inline-flex; align-self: flex-start; align-items: center; gap: 14px; font: 600 12px/1 Inter, sans-serif; letter-spacing: 0.22em; color: #983134"><span class="draw" style="display: block; width: 44px; height: 2px; background: #EC3137"></span>SOBRE O ESCRITÓRIO</span>
+<h2 id="t-sobre" style="margin: 0; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.1; font-weight: 800; letter-spacing: -0.03em; color: #2A2829">Compromisso com uma atuação jurídica responsável</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.65; color: #545052">Orientação e defesa de interesses jurídicos com atendimento profissional, transparente e atento a cada situação.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 22px; margin-top: 6px; text-align: left">
-<div style="border-top: 2px solid #EC3137; padding-top: 16px"><p style="margin: 0; font: 800 17px/1.3 Manrope, sans-serif">Profissional</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.55; color: rgba(255,255,255,0.68)">Orientação técnica e objetiva</p></div>
-<div style="border-top: 2px solid #EC3137; padding-top: 16px"><p style="margin: 0; font: 800 17px/1.3 Manrope, sans-serif">Transparente</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.55; color: rgba(255,255,255,0.68)">Clareza sobre caminhos e limites</p></div>
-<div style="border-top: 2px solid #EC3137; padding-top: 16px"><p style="margin: 0; font: 800 17px/1.3 Manrope, sans-serif">Individual</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.55; color: rgba(255,255,255,0.68)">Atenção às particularidades de cada caso</p></div>
+<div style="border-top: 2px solid #EC3137; padding-top: 16px"><p style="margin: 0; font: 800 17px/1.3 Manrope, sans-serif; color: #2A2829">Profissional</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.55; color: #6A6567">Orientação técnica e objetiva</p></div>
+<div style="border-top: 2px solid #EC3137; padding-top: 16px"><p style="margin: 0; font: 800 17px/1.3 Manrope, sans-serif; color: #2A2829">Transparente</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.55; color: #6A6567">Clareza sobre caminhos e limites</p></div>
+<div style="border-top: 2px solid #EC3137; padding-top: 16px"><p style="margin: 0; font: 800 17px/1.3 Manrope, sans-serif; color: #2A2829">Individual</p><p style="margin: 6px 0 0; font-size: 14px; line-height: 1.55; color: #6A6567">Atenção às particularidades de cada caso</p></div>
 </div>
-<p style="margin: 4px 0 0; font: 600 13px/1 Inter, sans-serif; letter-spacing: 0.14em; color: rgba(255,255,255,0.6)">OAB/SP 12.681</p>
+</div>
+</div>
+<div id="canais" class="rv" style="background: #F6F4F2; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px 48px">
+<div class="m-center" style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: #2A2829">Canais oficiais do escritório</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #545052">Ficou com alguma dúvida? Conheça o escritório pelo site e pelo Instagram.</p>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+<a class="canal" href="https://gfadvogados.jud.adv.br/" target="_blank" rel="noopener noreferrer"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><span style="display: flex; flex-direction: column; gap: 4px; min-width: 0"><span style="font: 600 12px/1 Inter, sans-serif; letter-spacing: 0.14em; color: #6A6567">SITE</span><span style="font: 700 17px/1.3 Manrope, sans-serif; overflow-wrap: anywhere">gfadvogados.jud.adv.br</span></span><span style="margin-left: auto; color: #983134"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+<a class="canal" href="https://gefadv.com.br/" target="_blank" rel="noopener noreferrer"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><span style="display: flex; flex-direction: column; gap: 4px; min-width: 0"><span style="font: 600 12px/1 Inter, sans-serif; letter-spacing: 0.14em; color: #6A6567">SITE</span><span style="font: 700 17px/1.3 Manrope, sans-serif; overflow-wrap: anywhere">gefadv.com.br</span></span><span style="margin-left: auto; color: #983134"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+<a class="canal" href="https://www.instagram.com/gf_advogados/" target="_blank" rel="noopener noreferrer"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></span><span style="display: flex; flex-direction: column; gap: 4px; min-width: 0"><span style="font: 600 12px/1 Inter, sans-serif; letter-spacing: 0.14em; color: #6A6567">INSTAGRAM</span><span style="font: 700 17px/1.3 Manrope, sans-serif; overflow-wrap: anywhere">@gf_advogados</span></span><span style="margin-left: auto; color: #983134"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+</div>
 </div>
 </div>
 </section>
@@ -322,10 +342,9 @@ Atendimento para casos em todo o estado de São Paulo.</p>
 </div>
 </section>
 
-<!-- 10 + 11 CTA FINAL COM FORMULÁRIO — foto de fundo -->
+<!-- 10 + 11 CTA FINAL COM FORMULÁRIO -->
 <section id="formulario" aria-labelledby="t-form" style="position: relative; overflow: hidden; background: #161516; color: #FFFFFF">
-<img class="px" src="assets/img/bg-cidade.webp" srcset="assets/img/bg-cidade-m.webp 900w, assets/img/bg-cidade.webp 1920w" sizes="100vw" width="1920" height="1097" alt="Vista noturna de São Paulo a partir de um escritório" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
-<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(22,21,22,0.82) 0%, rgba(22,21,22,0.9) 60%, rgba(22,21,22,0.96) 100%)"></div>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(900px 520px at 85% 10%, rgba(152,49,52,0.38), transparent 70%), radial-gradient(700px 460px at 0% 100%, rgba(236,49,55,0.12), transparent 70%)"></div>
 <div class="sec" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 130px 24px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px 80px">
 <div class="rv m-center" style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 24px; position: sticky; top: 120px">
 <span style="display: inline-flex; align-self: flex-start; align-items: center; gap: 14px; font: 600 12px/1 Inter, sans-serif; letter-spacing: 0.22em; color: #F1A9AB"><span class="draw" style="display: block; width: 44px; height: 2px; background: #EC3137"></span>ANÁLISE DO CASO</span>
@@ -368,20 +387,21 @@ Atendimento para casos em todo o estado de São Paulo.</p>
 </main>
 
 <!-- 12 FOOTER -->
-<footer style="background: #121112; color: rgba(255,255,255,0.72)">
-<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 110px; display: flex; flex-direction: column; gap: 36px">
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 32px">
-<span style="display: flex; align-items: center; gap: 14px"><img src="assets/img/logo-marca-dark.webp" alt="" loading="lazy" decoding="async" width="240" height="240" style="height: 64px; width: auto"><span style="display: flex; flex-direction: column; gap: 6px; line-height: 1"><span style="font: 800 19px/1 Manrope, sans-serif; letter-spacing: 0.02em; color: #FFFFFF">GUIMARÃES <span style="color: #EC3137">&amp;</span> FERREIRA</span><span style="font: 600 10px/1 Inter, sans-serif; letter-spacing: 0.22em; color: rgba(255,255,255,0.65)">SOCIEDADE DE ADVOGADOS</span></span></span>
-<nav aria-label="Rodapé" style="display: flex; flex-wrap: wrap; gap: 14px 30px; font-size: 14px">
-<a href="#golpe-pix" style="color: rgba(255,255,255,0.85); text-decoration: none">Golpe do Pix</a>
-<a href="#motoristas" style="color: rgba(255,255,255,0.85); text-decoration: none">Motoristas de aplicativo</a>
-<a href="/privacidade" style="color: rgba(255,255,255,0.85); text-decoration: none">Política de privacidade</a>
-<a href="#aviso-legal" style="color: rgba(255,255,255,0.85); text-decoration: none">Aviso legal</a>
+<footer style="background: #F6F4F2; color: #545052; border-top: 4px solid #983134">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 110px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px 40px">
+<img src="assets/img/logo-gf.webp" alt="Guimarães &amp; Ferreira Sociedade de Advogados" loading="lazy" decoding="async" width="720" height="458" style="height: 92px; width: auto">
+<div style="display: flex; flex-wrap: wrap; gap: 14px 30px; font-size: 15px; font-weight: 600"><a href="https://gfadvogados.jud.adv.br/" target="_blank" rel="noopener noreferrer" style="color: #2A2829; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><span style="color: #983134; display: inline-flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span>gfadvogados.jud.adv.br</a><a href="https://gefadv.com.br/" target="_blank" rel="noopener noreferrer" style="color: #2A2829; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><span style="color: #983134; display: inline-flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span>gefadv.com.br</a><a href="https://www.instagram.com/gf_advogados/" target="_blank" rel="noopener noreferrer" style="color: #2A2829; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><span style="color: #983134; display: inline-flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></span>@gf_advogados</a></div>
+<nav aria-label="Rodapé" style="display: flex; flex-wrap: wrap; gap: 12px 26px; font-size: 14px">
+<a href="#golpe-pix" style="color: #545052; text-decoration: none">Golpe do Pix</a>
+<a href="#motoristas" style="color: #545052; text-decoration: none">Motoristas de aplicativo</a>
+<a href="/privacidade" style="color: #545052; text-decoration: none">Política de privacidade</a>
+<a href="#aviso-legal" style="color: #545052; text-decoration: none">Aviso legal</a>
 </nav>
 </div>
-<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.1)">
-<p id="aviso-legal" style="margin: 0; flex: 1 1 520px; font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.6)">As informações desta página possuem caráter informativo e não substituem uma análise jurídica individualizada. A avaliação de cada caso depende de suas circunstâncias específicas. A divulgação não representa promessa de resultado.</p>
-<p style="margin: 0; font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.6)">Guimarães &amp; Ferreira Sociedade de Advogados · OAB/SP 12.681</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; padding-top: 26px; border-top: 1px solid #E2DEDA">
+<p id="aviso-legal" style="margin: 0; flex: 1 1 520px; font-size: 13px; line-height: 1.7; color: #6A6567">As informações desta página possuem caráter informativo e não substituem uma análise jurídica individualizada. A avaliação de cada caso depende de suas circunstâncias específicas. A divulgação não representa promessa de resultado.</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.7; color: #6A6567">Guimarães &amp; Ferreira Sociedade de Advogados · OAB/SP 12.681</p>
 </div>
 </div>
 </footer>

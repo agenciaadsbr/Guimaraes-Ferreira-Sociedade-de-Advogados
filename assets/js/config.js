@@ -14,9 +14,9 @@ window.LP_CONFIG = {
   SUPABASE_URL: 'https://qxhnjzyhtllmtdrcyygi.supabase.co',
   SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF4aG5qenlodGxsbXRkcmN5eWdpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIyMzczNjgsImV4cCI6MjA5NzgxMzM2OH0.DWf4I_x9F--H7ZZHUt_n4V3B__Nlsf1jNZdUV0vNBLU',
 
-  // WhatsApp do escritório: só dígitos, com 55 + DDD + número. PENDENTE (final 1217).
+  // WhatsApp do escritório (unidade de São Sebastião): só dígitos, com 55 + DDD + número.
   // Vazio = a /redirect confirma o envio e informa que o escritório vai retornar, sem abrir o WhatsApp.
-  WHATSAPP_NUMBER: '',
+  WHATSAPP_NUMBER: '5512997641217',
 
   // Mensagem inicial no WhatsApp, conforme o assunto (vem do botão clicado antes do formulário)
   WHATSAPP_MESSAGES: {

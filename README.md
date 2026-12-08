@@ -5,14 +5,14 @@ Design criado no Claude Design e convertido para este repositório.
 
 | Rota | Arquivo | O que faz |
 |---|---|---|
-| `/` | `index.html` | LP: Golpe do Pix (principal, critério de prejuízo acima de R$ 5.000) e desbloqueio de contas de motoristas de aplicativo (secundária). Grava 1 visita por carregamento e o lead (nome + WhatsApp + assunto do botão clicado) |
+| `/` | `index.html` | LP com as duas frentes em destaque igual desde o topo (início dividido em Golpe do Pix e Motoristas de aplicativo; seções na sequência: Pix → Motoristas). Critério do Pix: prejuízo acima de R$ 5.000. Bloco "Canais oficiais" com os sites gfadvogados.jud.adv.br e gefadv.com.br e o Instagram @gf_advogados. Grava 1 visita por carregamento e o lead (nome + WhatsApp + assunto do botão clicado) |
 | `/redirect` | `redirect.html` | Página de obrigado. Dispara a conversão (Pixel `Lead`, GA4 `generate_lead`, Google Ads `conversion`, dataLayer `lead_confirmado`) uma vez por lead e abre o WhatsApp após 3 s com mensagem conforme o assunto |
 | `/privacidade` | `privacidade.html` | Política de privacidade (LGPD) |
 | `/dashboard` | `dashboard.html` | Painel de leads com login (Supabase Auth + RLS) |
 
 ## Configuração — edite só `assets/js/config.js`
 
-- `WHATSAPP_NUMBER`: **pendente** (o escritório usa o final 1217). Vazio = a `/redirect` confirma o envio e informa que o escritório vai retornar, sem abrir o WhatsApp.
+- `WHATSAPP_NUMBER`: `5512997641217` — (12) 99764-1217, unidade de São Sebastião, informado na reunião de start (DDD a confirmar com o escritório). Vazio = a `/redirect` só confirma o envio, sem abrir o WhatsApp.
 - `GTM_ID`, `META_PIXEL_ID`, `GA4_ID`, `GOOGLE_ADS_SEND_TO`: vazios. Preenchidos, os scripts carregam sozinhos (nenhum ID fictício no código).
 - `SITE` = `guimaraes-ferreira` no Supabase **ADS BR CLIENTES** (`qxhnjzyhtllmtdrcyygi`). Anon key pública: RLS só permite **inserir** em `lp_visits`/`lp_leads`; ler exige login.
 
@@ -30,7 +30,7 @@ Usuário `Admin` → `admin@guimaraes-ferreira.adsbr.internal` (Supabase Auth) +
 
 ## Identidade visual
 
-Símbolo oficial do escritório (`logo-marca.webp` para fundo claro, `logo-marca-dark.webp` para fundo escuro), com o nome em texto ao lado. Paleta derivada da logo: grafite `#2A2829` / `#161516`, vinho `#983134`, vermelho `#EC3137` (detalhes), cinza `#6A6567`, off-white `#F6F4F2`. Tipografia: Manrope (títulos) e Inter (textos).
+Logotipo oficial completo do escritório (`logo-gf.webp`: símbolo, "GUIMARÃES & FERREIRA", "G&F", "SOCIEDADE DE ADVOGADOS" e OAB/SP 12.681), sempre sobre fundo claro e sem alterações de cor, a pedido da Dra. Ana Luisa (07/12/2026). Paleta derivada da logo: grafite `#2A2829` / `#161516`, vinho `#983134`, vermelho `#EC3137` (detalhes), cinza `#6A6567`, off-white `#F6F4F2`. Tipografia: Manrope (títulos) e Inter (textos).
 
 ## Imagens
 
@@ -42,4 +42,4 @@ Sem promessas de devolução, indenização ou desbloqueio; sem depoimentos, nú
 
 ## Pendências do escritório
 
-Número completo do WhatsApp, endereços das três unidades, e-mail institucional, IDs de GTM/Pixel/Google Ads e domínio. Ao definir o domínio, trocar `og:image` para URL absoluta.
+Links de Facebook e LinkedIn (não localizados), confirmação do DDD do WhatsApp, endereços das três unidades, e-mail institucional, IDs de GTM/Pixel/Google Ads e domínio. Ao definir o domínio, trocar `og:image` para URL absoluta.

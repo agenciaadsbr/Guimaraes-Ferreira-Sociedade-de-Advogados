@@ -23,7 +23,7 @@
   /* ---------- Parallax das imagens de fundo (fallback em JS) ---------- */
   if (!scrollTimeline && !reduce) {
     var pxs = [].slice.call(document.querySelectorAll('.px'));
-    var pxh = document.querySelector('.pxh');
+    var pxhs = [].slice.call(document.querySelectorAll('.pxh'));
     var ticking = false;
     var paint = function () {
       var vh = window.innerHeight;
@@ -33,11 +33,12 @@
         var p = Math.max(0, Math.min(1, (vh - r.top) / (vh + r.height)));
         el.style.transform = 'translate3d(0,' + (-12 + 24 * p).toFixed(2) + '%,0) scale(1.3)';
       });
-      if (pxh) {
-        var h = pxh.parentElement.offsetHeight || vh;
-        var y = Math.max(0, Math.min(1, window.scrollY / h));
-        pxh.style.transform = 'translate3d(0,' + (32 * y).toFixed(2) + '%,0)';
-      }
+      pxhs.forEach(function (el) {
+        var r = el.parentElement.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        var y = Math.max(0, Math.min(1, -r.top / (r.height || vh)));
+        el.style.transform = 'translate3d(0,' + (32 * y).toFixed(2) + '%,0)';
+      });
       ticking = false;
     };
     window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }, { passive: true });
