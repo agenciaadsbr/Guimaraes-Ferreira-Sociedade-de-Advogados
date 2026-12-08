@@ -5,7 +5,7 @@ Design criado no Claude Design e convertido para este repositório.
 
 | Rota | Arquivo | O que faz |
 |---|---|---|
-| `/` | `index.html` | LP com as duas frentes em destaque igual desde o topo (início dividido em Golpe do Pix e Motoristas de aplicativo; seções na sequência: Pix → Motoristas). Critério do Pix: prejuízo acima de R$ 5.000. Bloco "Canais oficiais" com os sites gfadvogados.jud.adv.br e gefadv.com.br e o Instagram @gf_advogados. Grava 1 visita por carregamento e o lead (nome + WhatsApp + assunto do botão clicado) |
+| `/` | `index.html` | LP com seção inicial clássica (foto de fundo, título com as duas frentes e botões), seguida de "Escolha a sua situação" dividida em Golpe do Pix e Motoristas de aplicativo com o mesmo destaque; seções na sequência: Pix → Motoristas. Critério do Pix: prejuízo acima de R$ 5.000. Bloco "Canais oficiais" com os sites gfadvogados.jud.adv.br e gefadv.com.br e o Instagram @gf_advogados. Grava 1 visita por carregamento e o lead (nome + WhatsApp + assunto do botão clicado) |
 | `/redirect` | `redirect.html` | Página de obrigado. Dispara a conversão (Pixel `Lead`, GA4 `generate_lead`, Google Ads `conversion`, dataLayer `lead_confirmado`) uma vez por lead e abre o WhatsApp após 3 s com mensagem conforme o assunto |
 | `/privacidade` | `privacidade.html` | Política de privacidade (LGPD) |
 | `/dashboard` | `dashboard.html` | Painel de leads com login (Supabase Auth + RLS) |
