@@ -82,6 +82,7 @@ footer p{max-width:1100px;margin:0 auto;padding:18px 24px;font-size:12px;color:r
   if (num.length < 12) { wa.style.display = 'none'; st.textContent = 'O escritório vai retornar pelo WhatsApp que você informou.'; bar.style.strokeDashoffset = '0'; return; }
   var url = 'https://wa.me/' + num + '?text=' + encodeURIComponent(text);
   wa.href = url;
+  wa.target = '_top';
 
   // Quem chega aqui sem ter enviado o formulário não é redirecionado automaticamente
   if (PREVIEW) { wa.target = '_blank'; st.textContent = 'Toque no botão para ver a conversa que se abre no WhatsApp do escritório.'; bar.style.strokeDashoffset = '0'; return; }
@@ -94,7 +95,8 @@ footer p{max-width:1100px;margin:0 auto;padding:18px 24px;font-size:12px;color:r
   });
   setTimeout(function () {
     st.textContent = 'Abrindo o WhatsApp… Se não abrir, toque no botão abaixo.';
-    location.href = url;
+    // Dentro do iframe do site (gefadv.com.br/consumidor) o WhatsApp precisa abrir na aba principal
+    try { window.top.location.href = url; } catch (e) { location.href = url; }
   }, secs * 1000);
 })();
 </script>

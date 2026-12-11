@@ -12,10 +12,12 @@
     if (src || med || camp) return [src, med, camp].filter(Boolean).join(' / ').slice(0, 200);
     if (p.get('fbclid')) return 'meta';
     if (p.get('gclid') || p.get('gbraid') || p.get('wbraid')) return 'google';
-    if (document.referrer) {
+    // Quando a LP roda no iframe do site, o wrapper repassa o referrer original em ?ref=
+    var ref = p.has('ref') ? p.get('ref') : document.referrer;
+    if (ref) {
       try {
-        var h = new URL(document.referrer).hostname.replace(/^www\./, '');
-        if (h && h !== location.hostname) return h;
+        var h = new URL(ref).hostname.replace(/^www\./, '');
+        if (h && h !== location.hostname && h !== 'gefadv.com.br') return h;
       } catch (e) {}
     }
     return 'direto';
